@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96">
+  <defs>
+    <linearGradient id="leaf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e632d"/>
+      <stop offset="100%" stop-color="#2c3a16"/>
+    </linearGradient>
+    <radialGradient id="marigold" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#ffd54f"/>
+      <stop offset="65%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#c2410c"/>
+    </radialGradient>
+  </defs>
+  <!-- Top gold-maroon cord -->
+  <rect width="360" height="7" fill="#711433"/>
+  <line x1="0" y1="6.5" x2="360" y2="6.5" stroke="#c9932f" stroke-width="2"/>
+  <!-- Draped jasmine & marigold loops -->
+  <path d="M0,10 Q90,62 180,10 Q270,62 360,10" fill="none" stroke="#fff8dc" stroke-width="5" stroke-linecap="round"/>
+  <path d="M0,10 Q90,62 180,10 Q270,62 360,10" fill="none" stroke="#e8d39a" stroke-width="1.5" stroke-dasharray="3 5"/>
+  <!-- Mango leaves hanging across -->
+  <g fill="url(#leaf)" stroke="#23300e" stroke-width="0.6">
+    <path d="M22,7 C14,24 14,44 22,58 C30,44 30,24 22,7 Z"/>
+    <path d="M58,7 C50,26 50,46 58,62 C66,46 66,26 58,7 Z"/>
+    <path d="M90,7 C82,28 82,50 90,68 C98,50 98,28 90,7 Z"/>
+    <path d="M122,7 C114,26 114,46 122,62 C130,46 130,26 122,7 Z"/>
+    <path d="M158,7 C150,24 150,44 158,58 C166,44 166,24 158,7 Z"/>
+    <path d="M202,7 C194,24 194,44 202,58 C210,44 210,24 202,7 Z"/>
+    <path d="M238,7 C230,26 230,46 238,62 C246,46 246,26 238,7 Z"/>
+    <path d="M270,7 C262,28 262,50 270,68 C278,50 278,28 270,7 Z"/>
+    <path d="M302,7 C294,26 294,46 302,62 C310,46 310,26 302,7 Z"/>
+    <path d="M338,7 C330,24 330,44 338,58 C346,44 346,24 338,7 Z"/>
+  </g>
+  <!-- Leaf midribs -->
+  <g stroke="#8da65c" stroke-width="0.8" opacity="0.7">
+    <line x1="22" y1="12" x2="22" y2="52"/><line x1="58" y1="12" x2="58" y2="56"/>
+    <line x1="90" y1="12" x2="90" y2="62"/><line x1="122" y1="12" x2="122" y2="56"/>
+    <line x1="158" y1="12" x2="158" y2="52"/><line x1="202" y1="12" x2="202" y2="52"/>
+    <line x1="238" y1="12" x2="238" y2="56"/><line x1="270" y1="12" x2="270" y2="62"/>
+    <line x1="302" y1="12" x2="302" y2="56"/><line x1="338" y1="12" x2="338" y2="52"/>
+  </g>
+  <!-- Hanging Jasmine Tassels -->
+  <g stroke="#fff9e6" stroke-width="2" stroke-linecap="round">
+    <line x1="90" y1="36" x2="90" y2="82"/>
+    <line x1="270" y1="36" x2="270" y2="82"/>
+    <line x1="180" y1="10" x2="180" y2="52"/>
+  </g>
+  <!-- Marigold Flowers + Crimson Buds -->
+  <circle cx="90" cy="36" r="10" fill="url(#marigold)" stroke="#9a1b41" stroke-width="1"/>
+  <circle cx="270" cy="36" r="10" fill="url(#marigold)" stroke="#9a1b41" stroke-width="1"/>
+  <circle cx="180" cy="14" r="11" fill="url(#marigold)" stroke="#9a1b41" stroke-width="1"/>
+  <circle cx="0" cy="14" r="11" fill="url(#marigold)"/>
+  <circle cx="360" cy="14" r="11" fill="url(#marigold)"/>
+  <circle cx="90" cy="84" r="4" fill="#9a1b41"/>
+  <circle cx="270" cy="84" r="4" fill="#9a1b41"/>
+  <circle cx="180" cy="54" r="4" fill="#9a1b41"/>
+</svg>

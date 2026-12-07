@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400">
+  <defs>
+    <linearGradient id="stoneWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7dfb3"/>
+      <stop offset="28%" stop-color="#e9bc8a"/>
+      <stop offset="85%" stop-color="#d5a36e"/>
+      <stop offset="100%" stop-color="#ae8252"/>
+    </linearGradient>
+    <linearGradient id="niche" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbeebe"/>
+      <stop offset="100%" stop-color="#f6dba2"/>
+    </linearGradient>
+    <linearGradient id="goldTrim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ae8252"/>
+      <stop offset="50%" stop-color="#fbe6a2"/>
+      <stop offset="100%" stop-color="#ae8252"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Temple Sandstone Wall -->
+  <rect width="960" height="400" fill="url(#stoneWall)"/>
+  <!-- Top & Bottom Carved Cornices -->
+  <rect x="0" y="0" width="960" height="22" fill="#ae8252"/>
+  <rect x="0" y="22" width="960" height="10" fill="url(#goldTrim)"/>
+  <rect x="0" y="368" width="960" height="10" fill="url(#goldTrim)"/>
+  <rect x="0" y="378" width="960" height="22" fill="#8c5f32"/>
+
+  <!-- Carved Decorative Frieze -->
+  <path d="M0,48 L960,48" stroke="#9a1b41" stroke-width="1.5" opacity="0.45"/>
+  <text x="480" y="88" text-anchor="middle" fill="#711433" font-family="Marcellus, Georgia, serif" font-size="23" letter-spacing="6">UNTIL THE SACRED HOUR</text>
+  <path d="M290,104 L670,104" stroke="#9a1b41" stroke-width="1.2" opacity="0.4"/>
+  <circle cx="480" cy="104" r="4" fill="#9a1b41" opacity="0.7"/>
+
+  <!-- 4 Pillared Sandstone Niches -->
+  <g stroke="#ae8252" stroke-width="2.5">
+    <path d="M126,330 L126,182 C126,144 162,126 196,126 C230,126 266,144 266,182 L266,330 Z" fill="url(#niche)"/>
+    <path d="M312,330 L312,182 C312,144 348,126 382,126 C416,126 452,144 452,182 L452,330 Z" fill="url(#niche)"/>
+    <path d="M498,330 L498,182 C498,144 534,126 568,126 C602,126 638,144 638,182 L638,330 Z" fill="url(#niche)"/>
+    <path d="M684,330 L684,182 C684,144 720,126 754,126 C788,126 824,144 824,182 L824,330 Z" fill="url(#niche)"/>
+  </g>
+  <!-- Inner Maroon Niche Arch Lines -->
+  <g fill="none" stroke="#9a1b41" stroke-width="1.2" opacity="0.55">
+    <path d="M134,324 L134,185 C134,152 166,136 196,136 C226,136 258,152 258,185 L258,324"/>
+    <path d="M320,324 L320,185 C320,152 352,136 382,136 C412,136 444,152 444,185 L444,324"/>
+    <path d="M506,324 L506,185 C506,152 538,136 568,136 C598,136 630,152 630,185 L630,324"/>
+    <path d="M692,324 L692,185 C692,152 724,136 754,136 C784,136 816,152 816,185 L816,324"/>
+  </g>
+
+  <!-- Labels inside bottom of each niche -->
+  <g fill="#711433" font-family="Marcellus, Georgia, serif" font-size="14" letter-spacing="3.5" text-anchor="middle">
+    <text x="196" y="308">DAYS</text>
+    <text x="382" y="308">HOURS</text>
+    <text x="568" y="308">MINS</text>
+    <text x="754" y="308">SECS</text>
+  </g>
+</svg>

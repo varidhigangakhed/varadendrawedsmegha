@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7df94"/>
+      <stop offset="50%" stop-color="#c9932f"/>
+      <stop offset="100%" stop-color="#8b5e12"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" fill="#711433"/>
+  <rect x="3" y="3" width="58" height="58" fill="none" stroke="url(#g1)" stroke-width="2.5"/>
+  <rect x="8" y="8" width="48" height="48" fill="#520c23" stroke="#e4be64" stroke-width="1"/>
+  <!-- Corner lotus rosette -->
+  <g transform="translate(32,32)">
+    <circle r="20" fill="#711433" stroke="url(#g1)" stroke-width="1.5"/>
+    <path d="M0,-18 C5,-10 5,-4 0,0 C-5,-4 -5,-10 0,-18 Z" fill="url(#g1)"/>
+    <path d="M0,18 C5,10 5,4 0,0 C-5,4 -5,10 0,18 Z" fill="url(#g1)"/>
+    <path d="M-18,0 C-10,-5 -4,-5 0,0 C-4,5 -10,5 -18,0 Z" fill="url(#g1)"/>
+    <path d="M18,0 C10,-5 4,-5 0,0 C4,5 10,5 18,0 Z" fill="url(#g1)"/>
+    <path d="M-12,-12 C-4,-9 -2,-6 0,0 C-6,-2 -9,-4 -12,-12 Z" fill="#f7df94" opacity="0.85"/>
+    <path d="M12,-12 C4,-9 2,-6 0,0 C6,-2 9,-4 12,-12 Z" fill="#f7df94" opacity="0.85"/>
+    <path d="M-12,12 C-4,9 -2,6 0,0 C-6,2 -9,4 -12,12 Z" fill="#f7df94" opacity="0.85"/>
+    <path d="M12,12 C4,9 2,6 0,0 C6,2 9,4 12,12 Z" fill="#f7df94" opacity="0.85"/>
+    <circle r="5" fill="#9a1b41" stroke="#f7df94" stroke-width="1.4"/>
+    <circle r="2" fill="#f7df94"/>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="gopuram" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c9932f" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#ae8252" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <!-- Distant temple silhouettes -->
+  <path d="M0,220 L0,165 L70,165 L95,120 L120,165 L195,165 L215,105 L235,68 L255,105 L275,165 L380,165 L405,130 L430,165 L520,165 L545,88 L575,40 L600,14 L625,40 L655,88 L680,165 L770,165 L795,130 L820,165 L925,165 L945,105 L965,68 L985,105 L1005,165 L1080,165 L1105,120 L1130,165 L1200,165 L1200,220 Z" fill="url(#gopuram)"/>
+  <!-- Tiered gopuram horizontal moldings -->
+  <g stroke="#c9932f" stroke-width="1.4" opacity="0.38">
+    <line x1="560" y1="62" x2="640" y2="62"/>
+    <line x1="548" y1="92" x2="652" y2="92"/>
+    <line x1="534" y1="122" x2="666" y2="122"/>
+    <line x1="220" y1="108" x2="250" y2="108"/>
+    <line x1="950" y1="108" x2="980" y2="108"/>
+  </g>
+</svg>

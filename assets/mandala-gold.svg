@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360">
+  <g fill="none" stroke="#c9932f" transform="translate(180,180)">
+    <circle r="170" stroke-width="1.5" stroke-dasharray="3 5"/>
+    <circle r="154" stroke-width="2"/>
+    <circle r="132" stroke-width="1" stroke-dasharray="6 4"/>
+    <circle r="102" stroke-width="1.6"/>
+    <circle r="68" stroke-width="1.2"/>
+    <circle r="34" stroke-width="1.5"/>
+    <!-- 12-petal outer lotus -->
+    <g stroke-width="1.3">
+      <path d="M0,-154 C16,-126 16,-108 0,-102 C-16,-108 -16,-126 0,-154 Z"/>
+      <path d="M0,154 C16,126 16,108 0,102 C-16,108 -16,126 0,154 Z"/>
+      <path d="M-154,0 C-126,-16 -108,-16 -102,0 C-108,16 -126,16 -154,0 Z"/>
+      <path d="M154,0 C126,-16 108,-16 102,0 C108,16 126,16 154,0 Z"/>
+      <g transform="rotate(45)">
+        <path d="M0,-154 C16,-126 16,-108 0,-102 C-16,-108 -16,-126 0,-154 Z"/>
+        <path d="M0,154 C16,126 16,108 0,102 C-16,108 -16,126 0,154 Z"/>
+        <path d="M-154,0 C-126,-16 -108,-16 -102,0 C-108,16 -126,16 -154,0 Z"/>
+        <path d="M154,0 C126,-16 108,-16 102,0 C108,16 126,16 154,0 Z"/>
+      </g>
+    </g>
+    <!-- 8-point sacred star -->
+    <polygon points="0,-102 22,-22 102,0 22,22 0,102 -22,22 -102,0 -22,-22" stroke="#9a1b41" stroke-width="1.2" opacity="0.7"/>
+    <polygon points="0,-102 22,-22 102,0 22,22 0,102 -22,22 -102,0 -22,-22" stroke-width="1.2" transform="rotate(45)"/>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <g fill="none" stroke="#c9932f" stroke-width="1.2" opacity="0.65">
+    <!-- Outer diamond & lotus kolam loops -->
+    <path d="M60,8 C72,26 94,48 112,60 C94,72 72,94 60,112 C48,94 26,72 8,60 C26,48 48,26 60,8 Z"/>
+    <path d="M22,22 C44,30 76,30 98,22 C90,44 90,76 98,98 C76,90 44,90 22,98 C30,76 30,44 22,22 Z" stroke="#9a1b41" stroke-opacity="0.45"/>
+    <circle cx="60" cy="60" r="18" stroke="#9a1b41" stroke-opacity="0.5"/>
+    <circle cx="60" cy="60" r="8"/>
+    <!-- 4-way corner arcs -->
+    <path d="M0,18 A18,18 0 0,0 18,0 M102,0 A18,18 0 0,0 120,18 M120,102 A18,18 0 0,0 102,120 M18,120 A18,18 0 0,0 0,102"/>
+  </g>
+  <!-- Pulli (kolam dots) -->
+  <g fill="#9a1b41" opacity="0.4">
+    <circle cx="60" cy="60" r="2.2"/>
+    <circle cx="60" cy="30" r="1.8"/><circle cx="60" cy="90" r="1.8"/>
+    <circle cx="30" cy="60" r="1.8"/><circle cx="90" cy="60" r="1.8"/>
+    <circle cx="34" cy="34" r="1.6"/><circle cx="86" cy="34" r="1.6"/>
+    <circle cx="34" cy="86" r="1.6"/><circle cx="86" cy="86" r="1.6"/>
+  </g>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1066" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="hbGlow" cx="50%" cy="38%" r="58%">
+      <stop offset="0%" stop-color="#fff8da"/>
+      <stop offset="65%" stop-color="#fbebb3"/>
+      <stop offset="100%" stop-color="#ecd084"/>
+    </radialGradient>
+    <linearGradient id="hbGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbe7a3"/>
+      <stop offset="55%" stop-color="#c9932f"/>
+      <stop offset="100%" stop-color="#8a5e13"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="1066" fill="url(#hbGlow)"/>
+
+  <!-- Side Temple Mandapam Pillars -->
+  <g opacity="0.22" fill="#9a1b41">
+    <rect x="0" y="0" width="28" height="1066"/>
+    <rect x="572" y="0" width="28" height="1066"/>
+    <rect x="28" y="0" width="6" height="1066" fill="#c9932f"/>
+    <rect x="566" y="0" width="6" height="1066" fill="#c9932f"/>
+  </g>
+
+  <!-- Hanging Mango-Leaf & Marigold Toranam Garlands at Top -->
+  <path d="M0,18 Q150,126 300,26 Q450,126 600,18" fill="none" stroke="#fff8de" stroke-width="10"/>
+  <path d="M0,18 Q150,126 300,26 Q450,126 600,18" fill="none" stroke="#c9932f" stroke-width="2.5" stroke-dasharray="6 8"/>
+  <path d="M0,48 Q150,164 300,58 Q450,164 600,48" fill="none" stroke="#3f4a26" stroke-width="4" opacity="0.45"/>
+  <g fill="#f59e0b" stroke="#9a1b41" stroke-width="1.5">
+    <circle cx="150" cy="72" r="14"/><circle cx="450" cy="72" r="14"/><circle cx="300" cy="28" r="15"/>
+  </g>
+  <g stroke="#fff8de" stroke-width="3">
+    <line x1="80" y1="54" x2="80" y2="155"/><line x1="520" y1="54" x2="520" y2="155"/>
+    <line x1="150" y1="86" x2="150" y2="178"/><line x1="450" y1="86" x2="450" y2="178"/>
+  </g>
+  <g fill="#9a1b41">
+    <circle cx="80" cy="160" r="6"/><circle cx="520" cy="160" r="6"/>
+    <circle cx="150" cy="184" r="6"/><circle cx="450" cy="184" r="6"/>
+  </g>
+
+  <!-- Bottom Temple Gopuram & Royal Wedding Procession Scene -->
+  <g transform="translate(0, 740)">
+    <!-- Temple Skyline Backdrop -->
+    <path d="M0,326 L0,180 L65,180 L95,115 L125,180 L215,180 L250,70 L285,30 L315,30 L350,70 L385,180 L475,180 L505,115 L535,180 L600,180 L600,326 Z"
+          fill="#c9932f" opacity="0.2"/>
+    <!-- Decorative Archway Divider -->
+    <path d="M40,86 Q300,34 560,86" fill="none" stroke="url(#hbGold)" stroke-width="2.5" opacity="0.75"/>
+    <!-- Royal Procession Silhouettes: Decorated Elephant, Palanquin, Musicians -->
+    <g fill="#711433" opacity="0.28" transform="translate(40, 175)">
+      <!-- Elephant with Howdah -->
+      <path d="M45,95 L45,55 Q52,32 85,32 Q115,32 122,55 L122,95 L108,95 L108,68 L85,68 L85,95 L72,95 L72,68 L58,68 L58,95 Z"/>
+      <path d="M120,44 Q138,48 134,76 Q132,88 124,84" fill="none" stroke="#711433" stroke-width="7" stroke-linecap="round"/>
+      <rect x="66" y="14" width="38" height="20" rx="4"/>
+      <path d="M62,14 L85,-2 L108,14 Z" fill="#c9932f"/>
+      <!-- Royal Umbrella above Elephant -->
+      <line x1="85" y1="-2" x2="85" y2="-24" stroke="#711433" stroke-width="2.5"/>
+      <path d="M65,-20 Q85,-36 105,-20 Z" fill="#9a1b41"/>
+
+      <!-- Palanquin (Palki) -->
+      <line x1="190" y1="68" x2="340" y2="68" stroke="#711433" stroke-width="4"/>
+      <path d="M225,68 L225,38 Q265,12 305,38 L305,68 Z"/>
+      <circle cx="200" cy="62" r="8"/><rect x="195" y="70" width="10" height="25"/>
+      <circle cx="330" cy="62" r="8"/><rect x="325" y="70" width="10" height="25"/>
+
+      <!-- Nadaswaram Musicians -->
+      <circle cx="395" cy="54" r="8"/><path d="M386,64 L404,64 L408,95 L382,95 Z"/>
+      <line x1="402" y1="58" x2="430" y2="48" stroke="#711433" stroke-width="3"/>
+      <circle cx="455" cy="54" r="8"/><path d="M446,64 L464,64 L468,95 L442,95 Z"/>
+      <line x1="462" y1="58" x2="490" y2="48" stroke="#711433" stroke-width="3"/>
+    </g>
+    <!-- Ground lotus trim -->
+    <rect x="0" y="298" width="600" height="28" fill="#711433" opacity="0.18"/>
+  </g>
+</svg>

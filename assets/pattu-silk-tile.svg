@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <!-- Kanchipuram Pattu Silk Brocade Texture -->
+  <g fill="none" stroke="#c9932f" stroke-width="0.9" opacity="0.42">
+    <path d="M0,0 L180,180 M180,0 L0,180" stroke-dasharray="2 4"/>
+    <path d="M90,0 L180,90 L90,180 L0,90 Z"/>
+    <path d="M90,22 L158,90 L90,158 L22,90 Z" stroke="#9a1b41" stroke-opacity="0.28"/>
+  </g>
+  <!-- Zari Mango Paisley / Chakra Buttah -->
+  <g transform="translate(90,90)" fill="none" stroke="#c9932f" stroke-width="1.1" opacity="0.52">
+    <circle r="14"/>
+    <circle r="6" fill="#c9932f" fill-opacity="0.2"/>
+    <path d="M0,-24 C7,-16 7,-8 0,0 C-7,-8 -7,-16 0,-24 Z"/>
+    <path d="M0,24 C7,16 7,8 0,0 C-7,8 -7,16 0,24 Z"/>
+    <path d="M-24,0 C-16,-7 -8,-7 0,0 C-8,7 -16,7 -24,0 Z"/>
+    <path d="M24,0 C16,-7 8,-7 0,0 C8,7 16,7 24,0 Z"/>
+  </g>
+  <!-- Corner Rudraksha & Gold Dots -->
+  <g fill="#c9932f" opacity="0.45">
+    <circle cx="0" cy="0" r="6"/><circle cx="180" cy="0" r="6"/>
+    <circle cx="0" cy="180" r="6"/><circle cx="180" cy="180" r="6"/>
+    <circle cx="45" cy="45" r="2.5"/><circle cx="135" cy="45" r="2.5"/>
+    <circle cx="45" cy="135" r="2.5"/><circle cx="135" cy="135" r="2.5"/>
+  </g>
+</svg>
