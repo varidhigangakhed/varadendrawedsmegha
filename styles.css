@@ -373,7 +373,7 @@ html::-webkit-scrollbar-thumb:hover { background: var(--km-maroon-deep); }
 }
 .km-hero__content {
   position: absolute;
-  top: 22%;
+  top: 12%;
   left: 50%;
   transform: translateX(-50%);
   z-index: 2;
@@ -385,9 +385,9 @@ html::-webkit-scrollbar-thumb:hover { background: var(--km-maroon-deep); }
 }
 .km-hero__logo {
   display: block;
-  width: clamp(78px, 16vw, 118px);
+  width: clamp(62px, 14vw, 94px);
   height: auto;
-  margin: 0 auto 0.35rem;
+  margin: 0 auto 0.2rem;
 }
 
 @media (min-aspect-ratio: 3/5) {
@@ -533,11 +533,15 @@ html::-webkit-scrollbar-thumb:hover { background: var(--km-maroon-deep); }
   animation: kmxCueBob 2.2s ease-in-out infinite;
 }
 @media (max-aspect-ratio: 3/5) {
+  .km-hero__name { font-size: clamp(2.15rem, 11vw, 3.4rem); }
+  .km-hero__date { margin-top: 0.45rem; font-size: clamp(0.95rem, 3.8vw, 1.15rem); }
+  .km-hero__venue { margin-top: 0.5rem; padding-top: 0.5rem; }
   .kmx-scroll {
-    bottom: 28%;
+    bottom: max(1rem, env(safe-area-inset-bottom));
+    z-index: 6;
     gap: 0.1rem;
-    padding: 0.3rem 0.85rem 0.34rem;
-    background: rgba(251, 238, 184, 0.92);
+    padding: 0.35rem 0.95rem 0.4rem;
+    background: rgba(251, 238, 184, 0.94);
     border: 1px solid rgba(201, 147, 47, 0.85);
     border-radius: 14px;
     box-shadow: 0 4px 12px rgba(43, 22, 8, 0.16);
@@ -804,6 +808,8 @@ html::-webkit-scrollbar-thumb:hover { background: var(--km-maroon-deep); }
   position: absolute;
   left: 0;
   right: 0;
+  min-height: 150px;
+  pointer-events: none;
   z-index: 2;
 }
 .km-js .km-events__stop {
@@ -835,6 +841,7 @@ html::-webkit-scrollbar-thumb:hover { background: var(--km-maroon-deep); }
   top: 0;
   transform: translateY(-50%);
   width: min(50%, 300px);
+  pointer-events: auto;
 }
 .km-events__stop--left .km-events__card { left: 46%; text-align: left; }
 .km-events__stop--right .km-events__card { right: 46%; text-align: right; }

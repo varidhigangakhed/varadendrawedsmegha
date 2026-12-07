@@ -75,7 +75,6 @@
       img.className = 'km-couple__photo';
       img.src = person.photo;
       img.alt = person.name || who;
-      img.loading = 'lazy';
       img.decoding = 'async';
       img.addEventListener('error', showFallback);
       slot.appendChild(img);
@@ -198,7 +197,6 @@
     img.src = side === 'left' ? 'img/yatra-foot-left.png' : 'img/yatra-foot-right.png';
     img.alt = '';
     img.setAttribute('aria-hidden', 'true');
-    img.loading = 'lazy';
     img.decoding = 'async';
     return img;
   };
@@ -279,11 +277,10 @@
         mImg.className = 'km-events__medallion-art';
         mImg.src = medSrc;
         mImg.alt = '';
-        mImg.loading = 'lazy';
         mImg.decoding = 'async';
         med.appendChild(mImg);
       } else {
-        med.innerHTML = ICONS[ev.icon] || `<img class="km-events__medallion-art" src="${MEDALLION_IMAGES.nadaswaram}" alt="" loading="lazy" decoding="async">`;
+        med.innerHTML = ICONS[ev.icon] || `<img class="km-events__medallion-art" src="${MEDALLION_IMAGES.nadaswaram}" alt="" decoding="async">`;
       }
 
       const card = document.createElement('div');
@@ -421,7 +418,7 @@
         io.unobserve(e.target);
       });
     },
-    { threshold: 0.16, rootMargin: '0px 0px -6% 0px' }
+    { threshold: 0.01, rootMargin: '120px 0px 80px 0px' }
   );
   revealTargets.forEach((el) => io.observe(el));
 
@@ -465,6 +462,14 @@
     ticking = false;
     const vh = innerHeight;
     const y = scrollY;
+
+    revealTargets.forEach((el) => {
+      if (el.classList.contains('is-in')) return;
+      if (el.getBoundingClientRect().top <= vh * 1.08) {
+        el.classList.add('is-in');
+        io.unobserve(el);
+      }
+    });
 
     if (cue && y > 40) cue.classList.add('is-gone');
 
