@@ -966,7 +966,7 @@ html::-webkit-scrollbar-thumb:hover { background: var(--km-maroon-deep); }
 /* Royal Temple Umbrella (Parasol) matching source scale & position */
 .km-gallery__parasol {
   position: absolute;
-  top: clamp(72px, 21vw, 124px);
+  top: clamp(92px, 21vw, 128px);
   right: clamp(14px, 4.5vw, 30px);
   width: clamp(140px, 39vw, 250px);
   max-width: none;
@@ -984,14 +984,14 @@ html::-webkit-scrollbar-thumb:hover { background: var(--km-maroon-deep); }
 @media (max-width: 1280px) {
   .km-gallery__parasol {
     width: clamp(104px, 26vw, 168px);
-    top: calc(clamp(68px, 19vw, 84px) + 6px);
+    top: calc(clamp(68px, 19vw, 84px) + 22px);
     left: 50%;
     right: auto;
     translate: -50% 0;
     opacity: 0.78;
   }
   .km-gallery .km-container {
-    padding-top: calc(clamp(68px, 19vw, 84px) + clamp(104px, 26vw, 168px) * 1.12 + 12px);
+    padding-top: calc(clamp(68px, 19vw, 84px) + clamp(104px, 26vw, 168px) * 1.12 + 30px);
   }
 }
 

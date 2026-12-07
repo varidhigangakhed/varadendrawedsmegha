@@ -509,7 +509,7 @@
 
     if (parasol) {
       const r = parasol.parentElement.getBoundingClientRect();
-      const [lo, hi] = narrow.matches ? [-24, 0] : [-60, 140];
+      const [lo, hi] = narrow.matches ? [0, 18] : [0, 120];
       parasol.style.transform = `translate3d(0, ${clamp(-r.top * 0.12, lo, hi)}px, 0)`;
     }
   }
