@@ -1296,6 +1296,79 @@ html::-webkit-scrollbar-thumb:hover { background: var(--km-maroon-deep); }
 .kmx-btn--ghost { color: #5c1d12; background: transparent; border-color: var(--km-gold); }
 .kmx-btn--ghost:hover { background: rgba(201, 147, 47, 0.16); }
 
+/* ---------- Calendar Chooser Modal ---------- */
+.kmx-cal-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 220;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 1rem;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+.kmx-cal-modal[hidden] { display: none; }
+.kmx-cal-modal.is-open { opacity: 1; }
+@media (min-width: 560px) { .kmx-cal-modal { align-items: center; } }
+.kmx-cal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(43, 22, 8, 0.56);
+  backdrop-filter: blur(3px);
+}
+.kmx-cal-sheet {
+  position: relative;
+  width: min(100%, 400px);
+  padding: 1.5rem 1.25rem 1.35rem;
+  background: var(--km-parchment-warm);
+  border: 1px solid rgba(201, 147, 47, 0.65);
+  box-shadow: 0 20px 50px rgba(43, 22, 8, 0.35);
+  text-align: center;
+  color: #5c1d12;
+  transform: translateY(14px);
+  transition: transform 0.25s var(--kmx-ease);
+}
+.kmx-cal-modal.is-open .kmx-cal-sheet { transform: translateY(0); }
+.kmx-cal-close {
+  position: absolute;
+  top: 0.45rem;
+  right: 0.55rem;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  background: none;
+  font-size: 1.5rem;
+  line-height: 1;
+  color: var(--km-maroon);
+  cursor: pointer;
+}
+.kmx-cal-title { margin: 0; font-size: 1.15rem; color: var(--km-maroon); }
+.kmx-cal-sub { margin: 0.35rem 0 1rem; font-size: 0.9rem; opacity: 0.85; }
+.kmx-cal-list { display: flex; flex-direction: column; gap: 0.65rem; }
+.kmx-cal-opt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  padding: 0.7rem 1rem;
+  text-decoration: none;
+  color: var(--km-parchment);
+  background: var(--km-maroon);
+  border: 1px solid var(--km-maroon-deep);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.kmx-cal-opt:hover { background: var(--km-maroon-deep); transform: translateY(-1px); }
+.kmx-cal-opt--ics {
+  color: #5c1d12;
+  background: transparent;
+  border-color: var(--km-gold);
+}
+.kmx-cal-opt--ics:hover { background: rgba(201, 147, 47, 0.16); }
+.kmx-cal-opt__title { font-size: 0.68rem; letter-spacing: 0.12em; }
+.kmx-cal-opt__meta { margin-top: 0.2rem; font-size: 0.85rem; opacity: 0.88; }
+
 /* ---------- Scroll Reveals ---------- */
 .km-js .km-rv,
 .km-js .km-footer__greeting > *:not(.is-in),

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Varadendra & Megha Wedding//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kmx-0-20270222T074500@varadendrawedsmegha
+DTSTAMP:20261207T132000Z
+DTSTART:20270222T021500Z
+DTEND:20270222T034500Z
+SUMMARY:Muhurtham - Varadendra & Megha
+LOCATION:Sri Sujayeendra Teertha Kalyana Mantapa\, Raichur
+DESCRIPTION:Muhurtham. Directions: https://maps.app.goo.gl/pA5JyBLjwPiPWBXH
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:kmx-1-20270222T120000@varadendrawedsmegha
+DTSTAMP:20261207T132000Z
+DTSTART:20270222T063000Z
+DTEND:20270222T083000Z
+SUMMARY:Reception - Varadendra & Megha
+LOCATION:Sri Sujayeendra Teertha Kalyana Mantapa\, Raichur
+DESCRIPTION:Directions: https://maps.app.goo.gl/pA5JyBLjwPiPWBXH8
+END:VEVENT
+END:VCALENDAR

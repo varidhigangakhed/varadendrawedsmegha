@@ -625,18 +625,98 @@
     return lines.map(fold).join('\r\n') + '\r\n';
   };
 
-  if (calBtn) {
-    calBtn.addEventListener('click', () => {
-      const blob = new Blob([buildIcs()], { type: 'text/calendar;charset=utf-8' });
-      const a = document.createElement('a');
-      a.href = URL.createObjectURL(blob);
-      a.download = inv.icsName || 'wedding.ics';
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
-      toast(t('toastCal') || 'Calendar file downloaded');
+  const buildGoogleCalUrl = (e) => {
+    const [y, m, d] = e.date.split('-').map(Number);
+    const [hh, mm] = e.start.split(':').map(Number);
+    const startUtc = new Date(Date.UTC(y, m - 1, d, hh, mm));
+    const endUtc = new Date(startUtc.getTime() + (e.durationMin || 60) * 60000);
+    const fmt = (dt) =>
+      `${dt.getUTCFullYear()}${pad(dt.getUTCMonth() + 1)}${pad(dt.getUTCDate())}T${pad(dt.getUTCHours())}${pad(dt.getUTCMinutes())}00`;
+    const params = new URLSearchParams({
+      action: 'TEMPLATE',
+      text: `${e.name} - ${groomName} & ${brideName}`,
+      dates: `${fmt(startUtc)}/${fmt(endUtc)}`,
+      ctz: 'Asia/Kolkata',
+      location: e.venue || inv.venue || '',
+      details: `${e.note ? e.note + '. ' : ''}${t('icsDirections')}: ${e.mapUrl || inv.mapUrl || ''}`,
     });
+    return `https://calendar.google.com/calendar/render?${params.toString()}`;
+  };
+
+  const downloadIcsFallback = () => {
+    const blob = new Blob([buildIcs()], { type: 'text/calendar;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = inv.icsName || 'wedding.ics';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    toast(t('toastCal') || 'Calendar file downloaded');
+  };
+
+  const calModal = $('#kmx-cal-modal');
+  const calList = $('#kmx-cal-list');
+  const closeCalModal = () => {
+    if (!calModal || calModal.hidden) return;
+    calModal.hidden = true;
+    calModal.classList.remove('is-open');
+  };
+  const openCalModal = () => {
+    if (!calModal || !calList) {
+      downloadIcsFallback();
+      return;
+    }
+    if (!calList.childElementCount) {
+      dated.forEach((e) => {
+        const a = document.createElement('a');
+        a.className = 'kmx-cal-opt';
+        a.href = buildGoogleCalUrl(e);
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        const title = document.createElement('span');
+        title.className = 'kmx-cal-opt__title km-font-label';
+        title.textContent = `Google Calendar · ${e.name}`;
+        const meta = document.createElement('span');
+        meta.className = 'kmx-cal-opt__meta km-font-serif';
+        meta.textContent = [e.dateLabel, e.time].filter(Boolean).join(' · ');
+        a.append(title, meta);
+        calList.appendChild(a);
+      });
+
+      const icsA = document.createElement('a');
+      icsA.className = 'kmx-cal-opt kmx-cal-opt--ics';
+      icsA.href = inv.icsName || 'Varadendra-Megha-wedding.ics';
+      const title = document.createElement('span');
+      title.className = 'kmx-cal-opt__title km-font-label';
+      title.textContent = 'Apple / Outlook Calendar (.ics)';
+      const meta = document.createElement('span');
+      meta.className = 'kmx-cal-opt__meta km-font-serif';
+      meta.textContent = 'Saves all events together';
+      icsA.append(title, meta);
+      icsA.addEventListener('click', (ev) => {
+        if (!inv.icsName) {
+          ev.preventDefault();
+          downloadIcsFallback();
+        }
+      });
+      calList.appendChild(icsA);
+    }
+    calModal.hidden = false;
+    requestAnimationFrame(() => calModal.classList.add('is-open'));
+  };
+
+  if (calModal) {
+    calModal.addEventListener('click', (ev) => {
+      if (ev.target.closest('[data-cal-close]')) closeCalModal();
+    });
+    document.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Escape') closeCalModal();
+    });
+  }
+
+  if (calBtn) {
+    calBtn.addEventListener('click', openCalModal);
   }
 
   const shareLink = () => {
